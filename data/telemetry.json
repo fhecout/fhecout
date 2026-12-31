@@ -1,12 +1,12 @@
 {
  "user": "fhecout",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "since": "2025-12-28",
  "followers": 14,
- "repos": 17,
+ "repos": 19,
  "stars": 52,
- "commits": 132,
- "commitsYear": 48,
+ "commits": 137,
+ "commitsYear": 53,
  "issues": 0,
  "prs": 0,
  "reviews": 0,
@@ -14,27 +14,27 @@
  "languages": [
   {
    "name": "JavaScript",
-   "share": 43.65
+   "share": 32.92
   },
   {
    "name": "Swift",
-   "share": 39.12
-  },
-  {
-   "name": "TypeScript",
-   "share": 6.38
+   "share": 30.12
   },
   {
    "name": "C#",
-   "share": 5.9
+   "share": 24.36
   },
   {
-   "name": "CSS",
-   "share": 4.95
+   "name": "HTML",
+   "share": 7.79
+  },
+  {
+   "name": "TypeScript",
+   "share": 4.81
   }
  ],
  "contributions": {
-  "total": 149,
+  "total": 159,
   "first": "2022-08-16",
   "years": [
    {
@@ -55,10 +55,10 @@
    },
    {
     "year": 2026,
-    "total": 52
+    "total": 62
    }
   ],
-  "current": 3,
+  "current": 4,
   "longest": {
    "days": 4,
    "from": "2023-11-20",
@@ -1898,11 +1898,16 @@
   },
   {
    "date": "2026-12-29",
-   "count": 3,
-   "level": 2
+   "count": 6,
+   "level": 3
   },
   {
    "date": "2026-12-30",
+   "count": 7,
+   "level": 3
+  },
+  {
+   "date": "2026-12-31",
    "count": 0,
    "level": 0
   }
